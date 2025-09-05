@@ -1,5 +1,5 @@
 export interface Gif{
-  id: String;
-  title: String;
-  url: String;
+  id: string;
+  title: string;
+  url: string;
 }
